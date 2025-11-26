@@ -1,0 +1,30 @@
+when it comes to git hub it has been divided into two components
+1)Local Repo
+=============
+step 1:-we have to intialize git into local Repo
+        git init
+step 2:-configure the git using username and email
+git config--global user.name"username"
+git config--global user.email"email"    
+step3:-two segements
+       1)un-tracked/unstage
+       2)stage/tracked
+       untracked/un-stage
+       ------------------
+       1)creating a file
+       2)modidfying new file----->conevert un-tracked operation into tracked
+                                  operation git add file-name
+                                               or 
+                                               git add.
+                                               git commit -m "msg"
+       3)deleting the file   
+2)Cloud Repo
+=============
+step4:-we have to add cloud repo to the local repo
+       git remote add origin http-url
+step5:-we have to push all the code present in local repo to the cloud repo
+       git push -u origin branch-name
+                 |
+                 |
+                 upstream(sending code byte byte to cloud repo)  
+       git pull(is used to fetch data from the cloud repo)  
